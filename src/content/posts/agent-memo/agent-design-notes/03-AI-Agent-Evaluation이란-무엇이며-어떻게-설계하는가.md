@@ -1,9 +1,10 @@
 ---
-title: "AI Agent Evaluation이란 무엇이며, 어떻게 설계하는가?"
+title: "03. AI Agent Evaluation이란 무엇이며, 어떻게 설계하는가?"
 description: "AI Agent Evaluation의 개념과 평가 기준을 살펴보고, Dataset과 Grader를 활용해 성능과 신뢰성을 검증하고 설계 판단의 근거를 마련하는 방법을 이해합니다."
 pubDatetime: 2026-10-23T17:00:00+09:00
 tags:
   - AI Agent
+  - Agent 설계 노트
   - Evaluation
   - Evaluation Dataset
   - Grader
