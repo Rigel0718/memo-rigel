@@ -16,6 +16,10 @@
 - `src/assets/`: Astro가 처리하는 이미지와 SVG 아이콘. 글에서 빌드 파이프라인을 거쳐 사용할 자산을 둔다.
 - `public/`: favicon, 기본 OG 이미지와 같은 원본 그대로 배포할 정적 파일. `public/pagefind/`는 build 후 복사된 검색 bundle/index이며 `.gitignore`로 Git에서 제외한다. 배포 시에는 GitHub Actions의 build가 색인을 새로 만든다.
 - `series-plans/`: 시리즈별 목차와 편별 계획을 담는 작성용 Markdown. `<collection-slug>/<series-slug>.md` 구조이며 게시·build 대상이 아니다.
+- `.claude/skills/`: Claude Code가 작업별로 불러 쓰는 절차와 기준. 공통 지침의 원본은 `AGENTS.md`이고 `CLAUDE.md`는 이를 import한다.
+  - `memo-rigel-blog-writing`: 글의 기획·학습·집필·수정과 승인된 원고의 저장·빌드 확인.
+  - `blog-svg-diagrams`: 글에 넣는 light/dark SVG 다이어그램의 작성·수정·통합.
+  - `markdown-review`: 내용은 바꾸지 않고 Markdown 문법·포맷만 검수. `/markdown-review <파일>`로 직접 부를 때만 실행된다.
 - `.github/workflows/deploy.yml`: `main` push 또는 수동 실행 시 GitHub Pages를 build하고 deploy하는 workflow다.
 
 ## 설정 구조

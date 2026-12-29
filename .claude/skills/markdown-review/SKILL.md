@@ -1,3 +1,12 @@
+---
+name: markdown-review
+description: 블로그 글의 내용은 바꾸지 않고 Markdown 문법, escape, 포맷 오류만 찾아 수정한다.
+argument-hint: <파일>
+disable-model-invocation: true
+---
+
+대상 파일: $ARGUMENTS
+
 이 Markdown 파일 전체를 검수해줘.
 
 이번 작업의 목적은 **글의 내용 수정이 아니라 Markdown 문법과 포맷 오류를 찾아 수정하는 것**이야.
